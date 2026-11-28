@@ -1,0 +1,10 @@
+# Python environments (all three)
+.venv*/
+__pycache__/
+
+# data and logs, created on each machine
+ci.db
+ingest_log.txt
+
+# secrets, never commit
+.env
